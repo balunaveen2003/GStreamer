@@ -9,7 +9,11 @@ find_package(PkgConfig REQUIRED)
 
 pkg_check_modules(GSTREAMER REQUIRED
     gstreamer-1.0
+    gstreamer-app-1.0
+    gstreamer-video-1.0
 )
+
+find_package(OpenCV REQUIRED)
 
 add_executable(
     rtsp_stream
@@ -19,22 +23,25 @@ add_executable(
 target_include_directories(
     rtsp_stream
     PRIVATE
-    ${GSTREAMER_INCLUDE_DIRS}
+        ${GSTREAMER_INCLUDE_DIRS}
+        ${OpenCV_INCLUDE_DIRS}
 )
 
 target_link_directories(
     rtsp_stream
     PRIVATE
-    ${GSTREAMER_LIBRARY_DIRS}
+        ${GSTREAMER_LIBRARY_DIRS}
 )
 
 target_link_libraries(
     rtsp_stream
-    ${GSTREAMER_LIBRARIES}
+    PRIVATE
+        ${GSTREAMER_LIBRARIES}
+        ${OpenCV_LIBS}
 )
 
 target_compile_options(
     rtsp_stream
     PRIVATE
-    ${GSTREAMER_CFLAGS_OTHER}
+        ${GSTREAMER_CFLAGS_OTHER}
 )

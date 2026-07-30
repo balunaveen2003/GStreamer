@@ -1,3 +1,0 @@
-/home/scl/gstreamer_rtsp_cpp/build/CMakeFiles/rtsp_stream.dir
-/home/scl/gstreamer_rtsp_cpp/build/CMakeFiles/edit_cache.dir
-/home/scl/gstreamer_rtsp_cpp/build/CMakeFiles/rebuild_cache.dir

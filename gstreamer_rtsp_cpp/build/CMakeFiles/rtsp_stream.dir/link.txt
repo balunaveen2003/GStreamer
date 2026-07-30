@@ -1,1 +1,0 @@
-/usr/bin/c++ CMakeFiles/rtsp_stream.dir/main.cpp.o -o rtsp_stream  -lgstreamer-1.0 -lgobject-2.0 -lglib-2.0 
